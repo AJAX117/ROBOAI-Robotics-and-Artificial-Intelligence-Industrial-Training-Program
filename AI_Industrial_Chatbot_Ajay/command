@@ -1,0 +1,10 @@
+cd ~/AI_Industrial_Chatbot_Ajay
+source .venv/bin/activate
+unset PYTHONPATH
+streamlit run app.py
+
+What is the bearing lubrication interval for the CP-200 pump?
+What does alarm code E-204 mean?
+What torque is specified for the casing cover bolts?
+What are the lockout/tagout steps before servicing the conveyor?
+What is the warranty period on the CP-200 pump?
